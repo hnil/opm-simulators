@@ -281,7 +281,7 @@ namespace Opm {
         OPM_BEGIN_PARALLEL_TRY_CATCH()
         {
             if (initializeWellState) {
-                this->initializeWellPerfData(reportStepIdx);
+                this->initializeWellPerfData();
                 this->initializeWellState(reportStepIdx);
             }
             this->wbp_.initializeWBPCalculationService();
